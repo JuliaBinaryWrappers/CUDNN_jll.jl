@@ -1,77 +1,77 @@
 [[CUDNN]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "1fb1c92ee996b0d496b7c65e69cdcf5e7836b8ce"
+git-tree-sha1 = "a48be42ebb153bba790b4963dcd8e90cac6f4dd7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDNN.download]]
-    sha256 = "a5e37443e0a5b042dc5459a73aebf2122ef6d3e0195edb35c69c1bf239bf5c72"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.x86_64-linux-gnu-cuda+12.0.tar.gz"
+    sha256 = "c6df17c7ac8322f915273b0e991faba3845b2f64bfb415c24fac3cd659e33596"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.x86_64-linux-gnu-cuda+12.0.tar.gz"
 [[CUDNN]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "jetson"
-git-tree-sha1 = "e590deb2fb5296d15468d1a990b9b4b5e39f239b"
+git-tree-sha1 = "110c9dba339b50cde9ac55e0fb83880c173c6869"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDNN.download]]
-    sha256 = "cd9c6da6043cdf53664880b2da00afaec7d13d7ded1c4f58d4517f36019a68f6"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.aarch64-linux-gnu-cuda_platform+jetson-cuda+12.0.tar.gz"
+    sha256 = "1a3789fd666ec0397a50ce46e7c1bd7fa97fbdfe66e42d1b23546c7dbe2bf36c"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.aarch64-linux-gnu-cuda_platform+jetson-cuda+12.0.tar.gz"
 [[CUDNN]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "sbsa"
-git-tree-sha1 = "e590deb2fb5296d15468d1a990b9b4b5e39f239b"
+git-tree-sha1 = "110c9dba339b50cde9ac55e0fb83880c173c6869"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDNN.download]]
-    sha256 = "cd9c6da6043cdf53664880b2da00afaec7d13d7ded1c4f58d4517f36019a68f6"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    sha256 = "1a3789fd666ec0397a50ce46e7c1bd7fa97fbdfe66e42d1b23546c7dbe2bf36c"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[CUDNN]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "eca86c49c6505af5607b97ec9aa3925264864749"
+git-tree-sha1 = "5a1af40f14d853d6f05453a45ceb3f50c4fa88a5"
 lazy = true
 os = "windows"
 
     [[CUDNN.download]]
-    sha256 = "dae0c47db6e2698ff68b3e40992c597e6be548451fb19e318b2b948ec68ef631"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.x86_64-w64-mingw32-cuda+12.0.tar.gz"
+    sha256 = "9551299c4cc8edca1d78e81f470c30d7051b2e3dca30ad6cb50b22c2cc82c5f0"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.x86_64-w64-mingw32-cuda+12.0.tar.gz"
 [[CUDNN]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "dfa7d013adcf22752950e2d4e1db889a71629687"
+git-tree-sha1 = "f02358365dbd2acb55f4d7e9d7c5f63725b0c692"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDNN.download]]
-    sha256 = "bff413c3409b105154ceaa72f31170f9ab0acf2683aef3203682d8c9542cbdcc"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "4db7a4f9602c3f522399b5be6ba51b4821b1067a373ce816e7ee01f07b4e932a"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
 [[CUDNN]]
 arch = "aarch64"
 cuda = "13.0"
-git-tree-sha1 = "10cd48e6c9bdcc1bc336dbf2b26372ddd01cbd0d"
+git-tree-sha1 = "a5f6823e579aa1c75f6854fec06a3b8df7243737"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDNN.download]]
-    sha256 = "4dba7fc37698b80a65d833bb6134cd7bfc83ffa9a4dde4beedbd3a998d699cd9"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "6e6cad2660aea43f85cb6322697ac95aef2ec2fef3f5fb48563e0cfe89bc219d"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
 [[CUDNN]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "a053b7b1c8acba9cad40b404e18f10d016d28bb9"
+git-tree-sha1 = "d54853ec6bc9a2fd0ac508f856f297b7f8ececdd"
 lazy = true
 os = "windows"
 
     [[CUDNN.download]]
-    sha256 = "979cc071bc710c5c1580c4166745febb5d021ff36515b2df0fac1c2e8d58e9f7"
-    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.26.0+0/CUDNN.v9.26.0.x86_64-w64-mingw32-cuda+13.0.tar.gz"
+    sha256 = "0830cab6566a2ed8543fb0c251521ed02192b603aa8a9d46608b8792195b9f0b"
+    url = "https://github.com/JuliaBinaryWrappers/CUDNN_jll.jl/releases/download/CUDNN-v9.27.0+0/CUDNN.v9.27.0.x86_64-w64-mingw32-cuda+13.0.tar.gz"
