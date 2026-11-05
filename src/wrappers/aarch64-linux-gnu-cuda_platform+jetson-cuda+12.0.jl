@@ -3,27 +3,21 @@ export libcudnn, libcudnn_adv, libcudnn_cnn, libcudnn_engines_precompiled, libcu
 
 using CUDA_Runtime_jll
 JLLWrappers.@generate_wrapper_header("CUDNN")
-JLLWrappers.@declare_library_product(libcudnn, "libcudnn.so.9")
-JLLWrappers.@declare_library_product(libcudnn_adv, "libcudnn_adv.so.9")
+JLLWrappers.@declare_library_product(libcudnn_graph, "libcudnn_graph.so.9")
 JLLWrappers.@declare_library_product(libcudnn_cnn, "libcudnn_cnn.so.9")
+JLLWrappers.@declare_library_product(libcudnn_ops, "libcudnn_ops.so.9")
+JLLWrappers.@declare_library_product(libcudnn_adv, "libcudnn_adv.so.9")
+JLLWrappers.@declare_library_product(libcudnn, "libcudnn.so.9")
 JLLWrappers.@declare_library_product(libcudnn_engines_precompiled, "libcudnn_engines_precompiled.so.9")
+JLLWrappers.@declare_library_product(libcudnn_heuristic, "libcudnn_heuristic.so.9")
 JLLWrappers.@declare_library_product(libcudnn_engines_runtime_compiled, "libcudnn_engines_runtime_compiled.so.9")
 JLLWrappers.@declare_library_product(libcudnn_engines_tensor_ir, "libcudnn_engines_tensor_ir.so.9")
 JLLWrappers.@declare_library_product(libcudnn_ext, "libcudnn_ext.so.9")
-JLLWrappers.@declare_library_product(libcudnn_graph, "libcudnn_graph.so.9")
-JLLWrappers.@declare_library_product(libcudnn_heuristic, "libcudnn_heuristic.so.9")
-JLLWrappers.@declare_library_product(libcudnn_ops, "libcudnn_ops.so.9")
 function __init__()
     JLLWrappers.@generate_init_header(CUDA_Runtime_jll)
     JLLWrappers.@init_library_product(
-        libcudnn,
-        "lib/libcudnn.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libcudnn_adv,
-        "lib/libcudnn_adv.so",
+        libcudnn_graph,
+        "lib/libcudnn_graph.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -34,8 +28,32 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
+        libcudnn_ops,
+        "lib/libcudnn_ops.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libcudnn_adv,
+        "lib/libcudnn_adv.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libcudnn,
+        "lib/libcudnn.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
         libcudnn_engines_precompiled,
         "lib/libcudnn_engines_precompiled.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libcudnn_heuristic,
+        "lib/libcudnn_heuristic.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
@@ -54,24 +72,6 @@ function __init__()
     JLLWrappers.@init_library_product(
         libcudnn_ext,
         "lib/libcudnn_ext.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libcudnn_graph,
-        "lib/libcudnn_graph.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libcudnn_heuristic,
-        "lib/libcudnn_heuristic.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libcudnn_ops,
-        "lib/libcudnn_ops.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
